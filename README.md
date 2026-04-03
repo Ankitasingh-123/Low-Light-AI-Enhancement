@@ -1,2 +1,20 @@
-# Low-Light-AI-Enhancement
-This project enhances low-light images using AI-based image processing techniques. It improves visibility in dark conditions, helping real-time detection systems perform better. The solution simulates a Generative AI image-to-image pipeline and can be extended using GAN models in the future.
+# Low-Light Image Enhancement using Generative AI
+
+## Problem
+Low visibility in night/fog conditions reduces detection accuracy in safety systems.
+
+## Solution
+This project enhances low-light images using AI-based image processing techniques.
+
+## Approach
+- Input: Dark image
+- Processing: CLAHE-based enhancement (image-to-image transformation)
+- Output: Improved visibility image
+
+## Results
+- Significant brightness improvement observed
+- Better clarity for detection systems
+
+## Future Scope
+- Integration of GAN models (EnlightenGAN / Zero-DCE)
+- Real-time deployment in surveillance systems
